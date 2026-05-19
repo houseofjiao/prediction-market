@@ -1,0 +1,31 @@
+commit,description,local_dt,local_dr,local_da,mech_class,server_dt,notes
+soft_clamp_0.2,soft-clamp 0.5->0.2,1.54,,-1.56,mid_amp,-1.21,LEARNINGS table
+soft_clamp_0.0,soft-clamp removed,5.92,8.77,-3.09,mid_amp,-6.78,session validated false positive
+soft_mid_removal,soft mid_est clamp removed (massive),41.64,,,mid_amp,-17.19,LEARNINGS 2026-05-08 divergence
+conf_lead_4.0,confirmed_lead 2.0->4.0,0.57,,-0.86,mid_amp,-0.52,LEARNINGS table
+conf_lead_2.0_kept,5563a65 confirmed-lead 2.0,1.28,,,mid_amp,0.40,kept (small magnitude)
+conf_lead_20,confirmed-lead 20.0 catastrophe,7.74,,,mid_amp,-2.73,20k local 10/10
+arb_spread_widen,arb-aware spread widen,6.13,,-0.49,mid_amp,-0.94,LEARNINGS
+comp_mid_2.5,comp_mid_change x 2.5,,,,mid_amp,-0.53,LEARNINGS noise-band
+inv_mid_skew_1000,inv mid skew /1000,,,,mid_amp,-0.81,LEARNINGS noise-band
+fm_cap_5,fm cap 5.0,,,,mid_amp,-0.40,LEARNINGS noise-band
+arb_5to45,ARB_LOSS_AMPLIFIER 5.0->4.5,0.38,,-1.04,arb_defense,-0.25,LEARNINGS
+xt_bid_1800,XT bid 1500->1800,0.34,,0.02,orderbook,0.23,8539fe4 strict-gate
+xt_cascade,XT 240->1500 over 7 commits,1.42,,,orderbook,0.46,LEARNINGS XT amplification
+stable_ids,a87e7ae stable client IDs,1.93,,,orderbook,0.20,LEARNINGS cascade wave
+stack_8_commits,8-commit stack post-62.73,3.61,,,mid_amp,-1.41,LEARNINGS catastrophe
+stack_ac55be0,4 adv-sel candidates,0.10,,-0.09,orderbook,0.09,ac55be0 mixed
+d5_depth_quoting,2nd-tier ±2 ticks 40%,4.11,4.57,-0.46,depth_quoting,-1.23,session bd78aa2
+lf50_def,LOW_FLOW_CHECK_STEP 200->50,-1.20,-2.74,1.54,defensive,-0.89,session f16f8fa
+as_continuous_1_100,AS continuous 1/100,0.58,,-0.4,as_skew,-3.92,session AS class
+as_slope_1_25,AS slope 1/25,3.05,,,as_skew,-8.32,session AS class
+arb_sigma_floor,ARB_SIGMA_MULT 1.2 + FLOOR_CAP 350,0.5,,,arb_defense,-1.23,8595d1a revert
+tail_combo_kept,d2ac067 + cf41252 tight-tier,0.07,-0.21,0.27,defensive,0.13,session kept
+arb_5to35_to_5,ARB_LOSS_AMPLIFIER 3.5->5.0,,,,arb_defense,0.5,6a85550 low_retail validated kept
+cleanup_serverflat,info_boost/lag/late-phase removed,-0.12,,0.25,cleanup,0.01,e6b229a flat
+crit_a_remove_5,disable 5 mechanisms (criterion A),-12.84,,3.27,arb_defense,-12.32,LEARNINGS 1:1 transfer
+crit_b_disable_rl,disable RL policy alone,-0.49,,1.06,cleanup,-0.17,LEARNINGS criterion B
+stack_16_smallmag,16+ commits since 64.41,-0.087,,1.125,cleanup,0.06,LEARNINGS stack
+stack_a274c30,cs=4 il 200->250 stack,0.47,,0.36,orderbook,0.3,a274c30 stack
+floor_p_0.038_stack,FLOOR_PRICE 0.035->0.038,0.05,,0.08,floor_regime,0.05,ac55be0 partial
+rl_mlp_v4,RL/MLP 32->16->8->4 ES iter33,0.018,-0.323,0.340,arb_defense,0.13,d7adc0c server 64.73
